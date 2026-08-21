@@ -30,4 +30,14 @@ O **Bus Space** foi integralmente desenvolvido na linguagem **C**. Seu principal
 
 ---
 
+##  Como jogar
+
+Para compilar e executar o Bus Space, é necessário ter instalado:
+
+Um compilador C compatível;
+Um terminal/linha de comando;
+O arquivo ENTRADA.txt no mesmo diretório do executável.
+
+---
+
 > **Nota:** No momento, as configurações **"Editor de fases"** e **"Dificuldade"** não estão funcionais
